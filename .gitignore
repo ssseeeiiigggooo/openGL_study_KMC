@@ -1,0 +1,22 @@
+# ビルド結果
+build/
+out/
+
+# Visual Studio
+.vs/
+CMakeSettings.json
+*.user
+
+# VS Code（個人設定は共有しない）
+.vscode/*
+!.vscode/extensions.json
+
+# vcpkg が入れたライブラリ
+vcpkg_installed/
+
+# 個人用の CMake 設定
+CMakeUserPresets.json
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
